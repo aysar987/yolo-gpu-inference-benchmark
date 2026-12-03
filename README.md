@@ -1,4 +1,4 @@
-# sorot
+# yolo-gpu-inference-benchmark
 
 Deteksi objek dengan YOLO11 yang dioptimalkan untuk GPU dan pemrosesan paralel, plus alat untuk mengukur seberapa besar percepatannya dibanding cara biasa.
 
@@ -21,8 +21,8 @@ Berjalan di **Mac Apple Silicon** (MPS / CoreML), **GPU NVIDIA** (CUDA / TensorR
 Butuh Python 3.10 atau lebih baru.
 
 ```bash
-git clone https://github.com/<username>/sorot.git
-cd sorot
+git clone https://github.com/<username>/yolo-gpu-inference-benchmark.git
+cd yolo-gpu-inference-benchmark
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
