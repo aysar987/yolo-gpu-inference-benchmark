@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model (diunduh/diekspor otomatis)
+*.pt
+*.mlpackage/
+*.onnx
+*.engine
+*_openvino_model/
+
+# Hasil run
+*.json
+perbandingan.csv
+test_img/
+
+# Gambar pribadi (hapus baris ini kalau ingin ikut meng-upload gambar contoh)
+image/*
+!image/.gitkeep
+
+# macOS
+.DS_Store
